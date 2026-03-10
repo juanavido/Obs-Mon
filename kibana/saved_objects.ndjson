@@ -1,0 +1,1 @@
+{"type":"index-pattern","id":"telegraf-index-pattern","attributes":{"title":"telegraf-*","timeFieldName":"@timestamp"}}

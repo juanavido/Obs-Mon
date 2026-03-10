@@ -1,0 +1,148 @@
+Alerta;Servidor;Elemento Monitorizado;Warning;Critical;Notas
+cpu_linux_batch;(General - resto de hosts);CPU Unix;>=95% <98%;>=98%;Umbral por defecto
+cpu_linux_batch;SVPROEDGE01;CPU Unix;>=97% <99%;>=99%;Umbral personalizado
+cpu_linux_batch;SVDE8196;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVDE8197;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVDE8198;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVDE8199;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVLN2196;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVLN2197;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVLN2198;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_linux_batch;SVLN2199;CPU Unix;>=80% <90%;>=90%;Umbral personalizado
+cpu_win_batch;(General - resto de hosts);CPU Windows;>=95% <98%;>=98%;Umbral por defecto
+cpu_win_batch;SRBM0053;CPU Windows;>=98% <99%;>=99%;Umbral personalizado
+cpu_win_batch;SVDE9119;CPU Windows;>=98% <99%;>=99%;Umbral personalizado
+cpu_win_batch;SVDE9016;CPU Windows;>=98% <99%;>=99%;Umbral personalizado
+cpu_win_batch;SVBM1179;CPU Windows;#¿NOMBRE?;>=99.8%;Umbral personalizado
+mem_linux_batch;(General - resto de hosts);Memoria Unix;>=95% <98%;>=98%;Umbral por defecto
+mem_linux_batch;SVDE8196;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVDE8197;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVDE8198;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVDE8199;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVLN2196;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVLN2197;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVLN2198;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_linux_batch;SVLN2199;Memoria Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;(General - resto de hosts);Swap Unix;>=95% <98%;>=98%;Umbral por defecto
+mem_swap_linux_batch;SVDE8196;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVDE8197;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVDE8198;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVDE8199;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVLN2196;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVLN2197;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVLN2198;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_swap_linux_batch;SVLN2199;Swap Unix;>=90% <95%;>=95%;Umbral personalizado
+mem_global_win_batch;(General - resto de hosts);Memoria Global Windows;>=95% <98%;>=98%;Umbral por defecto
+mem_global_win_batch;Rol SQL (general);Memoria Global Windows;>=95% <98%;>=98%;Mismo umbral separado por rol
+mem_global_win_batch;SRBM0054;Memoria Global Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_global_win_batch;SRBM0053;Memoria Global Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_physical_win_batch;(General - resto de hosts);Memoria Fisica Windows;>=95% <98%;>=98%;Umbral por defecto
+mem_physical_win_batch;Rol SQL (general);Memoria Fisica Windows;>=95% <98%;>=98%;Mismo umbral separado por rol
+mem_physical_win_batch;SRBM0054;Memoria Fisica Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_physical_win_batch;SRBM0053;Memoria Fisica Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_physical_win_batch;SVDE9117;Memoria Fisica Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_physical_win_batch;SVDE9134;Memoria Fisica Windows;>=98% <99%;>=99%;Umbral personalizado
+mem_physical_win_batch;SVBM1164;Memoria Fisica Windows;>=99% <100%;>=100%;Umbral personalizado
+mem_physical_win_batch;SVDE9119;Memoria Fisica Windows;>=99% <100%;>=100%;Umbral personalizado
+mem_physical_win_batch;SVDE9133;Memoria Fisica Windows;>=99% <100%;>=100%;Umbral personalizado
+disk_linux_batch;(General <100GB);Disco Unix;>=85% <90%;>=90%;Escalonado por tamano de disco
+disk_linux_batch;(General 100-500GB);Disco Unix;>=88% <93%;>=93%;Escalonado por tamano de disco
+disk_linux_batch;(General 500-1500GB);Disco Unix;>=91% <95%;>=95%;Escalonado por tamano de disco
+disk_linux_batch;(General >1500GB);Disco Unix;>=94% <97%;>=97%;Escalonado por tamano de disco
+disk_linux_batch;SVDE8196;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVDE8197;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVDE8198;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVDE8199;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVLN2196;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVLN2197;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVLN2198;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVLN2199;Disco Unix;>=75% <90%;>=90%;Umbral fijo (no escalonado)
+disk_linux_batch;SVLN2102;Disco Unix;General (por tamano);General (por tamano);Excluye path /Backup
+disk_linux_batch;SVLN2103;Disco Unix;General (por tamano);General (por tamano);Excluye path /Backup
+disk_linux_batch;SVLN2104;Disco Unix;General (por tamano);General (por tamano);Excluye path /Backup
+disk_linux_batch;SVLN2068;Disco Unix;Custom;Custom;Excluido del general
+disk_linux_batch;SVLN2069;Disco Unix;Custom;Custom;Excluido del general
+disk_linux_batch;SVDE8161;Disco Unix;Custom;Custom;Excluido del general
+disk_linux_batch;SVDE8162;Disco Unix;Custom;Custom;Excluido del general
+disk_linux_batch;SVLN2212;Disco Unix;Custom;Custom;Excluido del general
+disk_linux_batch;(fstype=cifs);Disco Unix (CIFS);-;-;Excluido de alertas
+disk_win_batch;(General <=50000MB);Disco Windows;>=85% <90%;>=90%;Escalonado por tamano
+disk_win_batch;(General 50000-100000MB);Disco Windows;>=88% <95%;>=95%;Escalonado por tamano
+disk_win_batch;(General 100000-500000MB);Disco Windows;>=91% <98%;>=98%;Escalonado por tamano
+disk_win_batch;(General >500000MB);Disco Windows;>=94% <99%;>=99%;Escalonado por tamano
+disk_win_batch;SRBM0054;Disco Windows;General (excl D:);General (excl D:);Disco D: excluido de alertas
+disk_win_batch;BANCADC01;Disco Windows;General (excl F:);General (excl F:);Disco F: excluido de alertas
+disk_win_batch;BANCADC02;Disco Windows;General (excl F:);General (excl F:);Disco F: excluido de alertas
+disk_win_batch;SVDE9284;Disco Windows;General (excl F:);General (excl F:);Disco F: excluido de alertas
+disk_fs_linux_deadman;SVLN2114;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2115;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2117;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2118;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2102;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2103;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVLN2104;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVDE8081;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVDE8082;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_fs_linux_deadman;SVDE8083;NFS Filesystem (deadman);-;Sin datos (period 16m state_count>=2);Deadman NFS
+disk_win_deadman;(General - resto de hosts);Disco Windows (deadman);-;Sin datos (period 16m);Excluye HarddiskVolume
+disk_win_deadman;SRBM0054;Disco Windows (deadman);-;Sin datos (period 16m);Todos excepto D:
+disk_win_deadman;BANCADC01;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: y E:
+disk_win_deadman;BANCADC02;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: y E:
+disk_win_deadman;SVBM1290;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: y E:
+disk_win_deadman;SVBM1291;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: y E:
+disk_win_deadman;SRBM0002;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: D: y G:
+disk_win_deadman;SRBM0011;Disco Windows (deadman);-;Sin datos (period 16m);Solo C: D: y G:
+services_linux_stream;(General - resto de hosts);Servicios Linux (active_code);-;active_code != 0;Servicios estandar m360
+services_linux_stream;SRDMZ2071;Servicio: ssg.gateway.service;-;active_code != 0;Custom
+services_linux_stream;SRDMZ2072;Servicio: ssg.gateway.service;-;active_code != 0;Custom
+services_linux_stream;SRDMZ2114;Servicio: mysqld.service;-;active_code != 0;Custom
+services_linux_stream;SRDMZ2115;Servicio: mysqld.service;-;active_code != 0;Custom
+services_linux_stream;srdmz2116.bancamarch.es;Servicio: mysqld.service;-;active_code != 0;Nombre dominio FQDN
+services_linux_stream;SVLN2031;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2032;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2035;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2036;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2037;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2038;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2041;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2042;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2025;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2026;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2068;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2155;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2156;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2157;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2169;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2140;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2141;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2143;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;SVLN2144;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;TELEMARCH1;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;TELEMARCH2;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;TELEMARCH3;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;TELEMARCH4;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;BMSMTP01;Servicios custom;-;active_code != 0;Excluido del general
+services_linux_stream;BMSMTP02;Servicios custom;-;active_code != 0;Excluido del general
+processes_linux_deadman;(General - resto de hosts);Procesos Linux (deadman);-;Sin datos (period 21m);chronyd dhcpd ntpd rsyslogd sshd syslog
+processes_linux_deadman;BMSMTP01;Proceso: ediproxyth;-;Sin datos (period 21m);Custom
+processes_linux_deadman;BMSMTP02;Proceso: ediproxyth;-;Sin datos (period 21m);Custom
+processes_linux_deadman;SOBM1801;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1802;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1803;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1811;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1813;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1815;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1821;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1823;Procesos custom;-;Sin datos (period 21m);Excluido del general
+processes_linux_deadman;SOBM1826;Procesos custom;-;Sin datos (period 21m);Excluido del general
+appian_engines_stream;Todos hosts Appian;Appian Engines (state);-;state_count >= 3 (engine DOWN);SVLN* reciben SMS adicional
+appian_processes_stream;Todos hosts Appian;Appian Processes (running);-;state_count >= 3 (running=0);SVLN* reciben SMS adicional
+appian_search_server_stream;Todos hosts Appian;Appian Search Server (status);status = yellow;status = red;SVLN* reciben SMS adicional
+appian_urls_stream;Todos hosts Appian;Appian URLs (status_code);-;err_count >= 2 (status_code != 200);SVLN* reciben SMS adicional
+appian_data_server_stream;Todos hosts Appian;Appian Data Server (nodos);1-2 nodos unhealthy;Todos nodos unhealthy;Sin diferenciacion por servidor
+availability_linux_deadman;Todos hosts Unix;Disponibilidad Unix (deadman);-;Sin datos (period 10m);whereFilter = TRUE
+availability_win_deadman;Todos hosts Wintel;Disponibilidad Windows (deadman);-;Sin datos (period 10m);whereFilter = TRUE
+availability_mongodb_deadman;Todos hosts MongoDB;Disponibilidad MongoDB (deadman);-;Sin datos (period 10m);whereFilter = TRUE
+availability_cdc_deadman;Todos hosts CDC;Disponibilidad CDC (deadman);state_count >= 1;state_count >= 2 (period 5m);whereFilter por tipo/grupo/metrica
+availability_k4_deadman;Todos hosts K4;Disponibilidad K4 license (deadman);-;Sin datos (period 24h);whereFilter = TRUE
+ca_int_test_Version2;Todos hosts;Caducidad certificados;-;Expiracion <= 60 dias;Sin diferenciacion por servidor

@@ -1,0 +1,16 @@
+// Example batch TICKscript for InfluxDB 2 via v1 compatibility
+// Alerts when mean CPU system usage > 90% over last minute
+// Assumes Telegraf writes to bucket 'telegraf' with measurement 'cpu'
+
+data = batch
+    |query("SELECT mean(\"usage_system\") AS mean_system FROM \"telegraf\".\"autogen\".\"cpu\" WHERE \"cpu\" = 'cpu-total' AND time > now() - 1m")
+        .period(1m)
+        .every(1m)
+        .groupBy('host')
+
+data
+    |alert()
+        .id('cpu_system_high')
+        .message('CPU system high on {{ index .Tags "host" }}: {{ .Fields.mean_system }}')
+        .crit(lambda: "mean_system" > 90)
+        .log('/var/lib/kapacitor/alerts.log')

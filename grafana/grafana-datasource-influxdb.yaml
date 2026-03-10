@@ -1,0 +1,19 @@
+apiVersion: 1
+
+datasources:
+  - name: influxdb
+    uid: influxdb
+    type: influxdb
+    access: proxy
+    url: http://influxdb2:8086
+    isDefault: true
+    jsonData:
+      httpMode: POST
+      organization: "myorg"
+      defaultBucket: "telegraf"
+      version: "Flux"
+      tlsSkipVerify: true
+      minTimeInterval: "10s"
+      maxSeries: 1000
+    secureJsonData:
+      token: "my-super-secret-auth-token"

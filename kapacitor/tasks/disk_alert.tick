@@ -1,0 +1,20 @@
+// Disk usage alert (batch) for InfluxDB 2 via v1 compatibility
+// Alerts when mean disk.used_percent > 85% over last minute for root path
+// Assumes Telegraf writes to bucket 'telegraf' with measurement 'disk'
+
+data = batch
+    |query('''
+        SELECT mean("used_percent") AS mean_used_percent
+        FROM "telegraf"."autogen"."disk"
+        WHERE time > now() - 1m AND "path" = '/'
+    ''')
+        .period(1m)
+        .every(1m)
+        .groupBy('host')
+
+data
+    |alert()
+        .id('disk_root_used_percent_high')
+        .message('Disk / high on {{ index .Tags "host" }}: {{ .Fields.mean_used_percent }}%')
+        .crit(lambda: "mean_used_percent" > 85)
+        .log('/var/lib/kapacitor/alerts.log')

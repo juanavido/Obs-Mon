@@ -1,0 +1,20 @@
+// Memory usage alert (batch) for InfluxDB 2 via v1 compatibility
+// Alerts when mean mem.used_percent > 90% over last minute
+// Assumes Telegraf writes to bucket 'telegraf' with measurement 'mem'
+
+data = batch
+    |query('''
+        SELECT mean("used_percent") AS mean_used_percent
+        FROM "telegraf"."autogen"."mem"
+        WHERE time > now() - 1m
+    ''')
+        .period(1m)
+        .every(1m)
+        .groupBy('host')
+
+data
+    |alert()
+        .id('mem_used_percent_high')
+        .message('Memory high on {{ index .Tags "host" }}: {{ .Fields.mean_used_percent }}%')
+        .crit(lambda: "mean_used_percent" > 90)
+        .log('/var/lib/kapacitor/alerts.log')

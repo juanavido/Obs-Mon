@@ -1,0 +1,5 @@
+# InfluxDB Initialization Script
+
+CREATE DATABASE telegraf;
+CREATE USER admin WITH PASSWORD 'admin' WITH ALL PRIVILEGES;
+GRANT ALL ON telegraf TO admin;
